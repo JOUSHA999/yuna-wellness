@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YUNA's 30-Day Morning Reset Workbook | 35歳からの朝ヨガ30日ワークブック</title>
+<style>
+  @page { size: A4; margin: 14mm; }
+  :root {
+    --bg: #faf8f4;
+    --card: #ffffff;
+    --ink: #25211e;
+    --muted: #6e665f;
+    --accent: #6c7d6b;
+    --accent-soft: #eef2ed;
+    --warm: #b58d67;
+    --line: #e6dfd6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    max-width: 820px;
+    margin: 0 auto 28px;
+    background: var(--card);
+    padding: 42px 46px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    page-break-after: always;
+  }
+  .cover {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 32px;
+    align-items: center;
+    background: linear-gradient(135deg, #f8f5ef 0%, #eef2ed 100%);
+    min-height: 920px;
+  }
+  .cover img {
+    width: 100%;
+    border-radius: 18px;
+    box-shadow: 0 22px 44px rgba(37,33,30,0.14);
+    object-fit: cover;
+    aspect-ratio: 9 / 14;
+  }
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-family: "Hiragino Mincho ProN", Georgia, serif;
+    font-size: 34px;
+    line-height: 1.3;
+    font-weight: 600;
+    margin-bottom: 14px;
+  }
+  .subtitle {
+    font-size: 15px;
+    color: var(--muted);
+    margin-bottom: 26px;
+  }
+  .pill-list { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+  .pill {
+    font-size: 12px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid var(--line);
+    color: var(--ink);
+  }
+  .author {
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .author strong { color: var(--ink); display: block; font-size: 15px; }
+  h2 {
+    font-family: "Hiragino Mincho ProN", Georgia, serif;
+    font-size: 24px;
+    border-bottom: 2px solid var(--accent-soft);
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+    color: var(--ink);
+  }
+  h3 { font-size: 16px; color: var(--accent); margin: 20px 0 10px; }
+  .note-box {
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    padding: 16px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    margin: 16px 0 22px;
+  }
+  .day-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .day-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #fff;
+    font-size: 13px;
+  }
+  .day-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .day-num {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--warm);
+    letter-spacing: 0.08em;
+    display: block;
+  }
+  .day-title { font-weight: 700; color: var(--ink); display: block; }
+  .day-desc { font-size: 12px; color: var(--muted); }
+  .tracker-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .tracker-cell {
+    border: 1.5px solid var(--accent);
+    border-radius: 10px;
+    padding: 12px 8px;
+    text-align: center;
+    background: #fff;
+  }
+  .tracker-cell b { display: block; font-size: 15px; color: var(--accent); }
+  .tracker-cell span { font-size: 11px; color: var(--muted); }
+  .pose-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .pose-card {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .pose-card img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+  }
+  .pose-card .pbody { padding: 12px; font-size: 12.5px; }
+  .pose-card .pbody strong { display: block; margin-bottom: 4px; font-size: 14px; }
+  .check-list { list-style: none; margin-top: 10px; }
+  .check-list li {
+    padding: 10px 14px;
+    border-bottom: 1px dashed var(--line);
+    font-size: 13.5px;
+  }
+  @media print {
+    body { background: #fff; }
+    .page { border: none; border-radius: 0; margin: 0; padding: 10mm 10mm; }
+  }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: COVER -->
+<section class="page cover">
+  <div>
+    <div class="eyebrow">YUNA WELLNESS • DIGITAL WORKBOOK</div>
+    <h1>35歳からの朝ヨガ<br>30日間リセット・<br>ワークブック</h1>
+    <p class="subtitle">
+      The 30-Day 3-Minute Morning Reset Workbook<br>
+      無理をしない。完璧を目指さない。毎朝7時、3分だけ自分のからだをいたわるための実践ガイド。
+    </p>
+    <div class="pill-list">
+      <span class="pill">30日間の具体的な朝ルール</span>
+      <span class="pill">冷蔵庫に貼れる達成トラッカー</span>
+      <span class="pill">写真つき朝3ポーズガイド</span>
+      <span class="pill">35+ ヨガウエア選びチェック表</span>
+    </div>
+    <div class="author">
+      <strong>Created by YUNA (@yuna.moves.2026)</strong>
+      Yoga • Fitness • Activewear • AI-created virtual wellness personality<br>
+      Move beautifully. Feel confident.
+    </div>
+  </div>
+  <div>
+    <img src="./05-golden-hour-sage.jpg" alt="YUNA Morning Reset Cover">
+  </div>
+</section>
+
+<!-- PAGE 2: WELCOME & WEEK 1-2 -->
+<section class="page">
+  <div class="eyebrow">HOW TO USE THIS WORKBOOK</div>
+  <h2>はじめに — 3つの約束 (3 Simple Rules)</h2>
+  <div class="note-box">
+    <strong>1. 完璧じゃなくていい (Zero Perfectionism):</strong> 1日抜けても自分を責めない。次の朝またマットに座れば、それで合格です。<br>
+    <strong>2. まずは3分だけ (3 Minutes Only):</strong> 30分やろうとすると続きません。呼吸と3ポーズだけなら、忙しい朝でも続けられます。<br>
+    <strong>3. 終わったらチェックを入れる (Tick the Box):</strong> 小さな達成を毎日目で見える形にすると、3週間後には自然な習慣になります。
+  </div>
+
+  <h3>Week 1：呼吸とめぐりを起こす (Days 1–7 · Wake Up Gently)</h3>
+  <div class="day-grid">
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 01</span><span class="day-title">窓を開けて深呼吸5回</span><span class="day-desc">スマホを見る前に朝の空気を吸う。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 02</span><span class="day-title">白湯をゆっくり1杯</span><span class="day-desc">内臓をやさしく温めてから動く。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 03</span><span class="day-title">猫と牛のポーズ 60秒</span><span class="day-desc">背骨を丸めて反らせて朝のこわばりを解放。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 04</span><span class="day-title">肩回し＆首のストレッチ</span><span class="day-desc">耳と肩の距離を広げるイメージで各10回。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 05</span><span class="day-title">下犬のポーズ 45秒</span><span class="day-desc">膝を軽く曲げてOK。かかとを交互に足踏み。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 06</span><span class="day-title">朝の「ノー・スマホ」10分</span><span class="day-desc">起きて最初の10分を自分のためだけに使う。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 07</span><span class="day-title">1週間のごほうび振り返り</span><span class="day-desc">今週いちばん気持ちよかった朝を1行メモ。</span></div></label>
+  </div>
+
+  <h3>Week 2：姿勢と軸を整える (Days 8–14 · Posture & Core)</h3>
+  <div class="day-grid">
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 08</span><span class="day-title">朝3ポーズ通し (3分)</span><span class="day-desc">猫と牛 → 下犬 → あぐらで深呼吸。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 09</span><span class="day-title">胸を開くサイドストレッチ</span><span class="day-desc">左右30秒ずつ脇腹を長く伸ばす。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 10</span><span class="day-title">骨盤まわりのゆるめ運動</span><span class="day-desc">仰向けで膝を左右にパタンと倒す10回。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 11</span><span class="day-title">鏡の前で姿勢チェック</span><span class="day-desc">耳・肩・骨盤を一直線に10秒キープ。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 12</span><span class="day-title">お気に入りのウエアを着る</span><span class="day-desc">動きやすい一着が朝のスイッチになる。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 13</span><span class="day-title">ふくらはぎ＆足首ほぐし</span><span class="day-desc">むくみ予防に足首をゆっくり大きく回す。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 14</span><span class="day-title">折り返しセルフチェック</span><span class="day-desc">肩こり・寝起き・気分の変化に気づく。</span></div></label>
+  </div>
+</section>
+
+<!-- PAGE 3: WEEK 3-4 -->
+<section class="page">
+  <div class="eyebrow">DAYS 15–30 • CONSISTENCY & CONFIDENCE</div>
+  <h2>後半16日間 — 習慣を自分のものにする</h2>
+
+  <h3>Week 3：しなやかな強さをつくる (Days 15–21 · Gentle Strength)</h3>
+  <div class="day-grid">
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 15</span><span class="day-title">スロー・スクワット10回</span><span class="day-desc">呼吸を止めず、お尻を後ろへ引く意識。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 16</span><span class="day-title">体幹プランク 20秒×2</span><span class="day-desc">膝をついてもOK。お腹を薄く保つ。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 17</span><span class="day-title">股関節オープン・バタフライ</span><span class="day-desc">足裏を合わせて優しく上下に揺らす60秒。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 18</span><span class="day-title">朝日を浴びて5分ウォーキング</span><span class="day-desc">ベランダや玄関先で光を浴びるだけでもOK。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 19</span><span class="day-title">肩甲骨はがしストレッチ</span><span class="day-desc">両肘を大きく後ろへ回して呼吸を深く。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 20</span><span class="day-title">朝5分フルフロー</span><span class="day-desc">お気に入りのポーズを自由に繋げて動く。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 21</span><span class="day-title">3週間達成のお祝い 🎉</span><span class="day-desc">21日続いた自分をしっかり褒めてあげる。</span></div></label>
+  </div>
+
+  <h3>Week 4：自分らしいリズムを定着 (Days 22–30 · Own Your Rhythm)</h3>
+  <div class="day-grid">
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 22</span><span class="day-title">呼吸カウント4-4-6</span><span class="day-desc">4秒吸って、4秒止め、6秒かけて吐く。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 23</span><span class="day-title">背中＆腰のツイスト</span><span class="day-desc">椅子でも床でもOK。左右3呼吸ずつ。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 24</span><span class="day-title">たんぱく質＋温かい飲み物</span><span class="day-desc">動いた後のからだに優しい栄養を。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 25</span><span class="day-title">3分ヨガ＋1分瞑想</span><span class="day-desc">目を閉じて「今日楽しみなこと」を1つ。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 26</span><span class="day-title">下半身リセット・ストレッチ</span><span class="day-desc">前もも・裏ももを気持ちよく各30秒。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 27</span><span class="day-title">肩の力を抜くリセット合図</span><span class="day-desc">日中も思い出すたびに3秒脱力。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 28</span><span class="day-title">お気に入り曲で5分ストレッチ</span><span class="day-desc">好きな音楽と一緒にからだを喜ばせる。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 29</span><span class="day-title">夜の準備（マットを敷いて寝る）</span><span class="day-desc">明日の自分が迷わず始められる環境づくり。</span></div></label>
+    <label class="day-item"><input type="checkbox"><div><span class="day-num">DAY 30</span><span class="day-title">30日達成！新しい自分へ</span><span class="day-desc">「からだは一緒に生きていくもの」を実感。</span></div></label>
+  </div>
+</section>
+
+<!-- PAGE 4: PRINTABLE FRIDGE TRACKER & BONUSES -->
+<section class="page">
+  <div class="eyebrow">PRINTABLE FRIDGE TRACKER & BONUSES</div>
+  <h2>冷蔵庫に貼れる 30日トラッカー & 特典ガイド</h2>
+  <p style="font-size:13px;color:var(--muted);">このページを印刷して冷蔵庫や壁に貼り、毎朝3分できたら大きく◯をつけてください。</p>
+
+  <div class="tracker-grid">
+    <div class="tracker-cell"><b>Day 01</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 02</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 03</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 04</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 05</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 06</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 07</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 08</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 09</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 10</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 11</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 12</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 13</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 14</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 15</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 16</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 17</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 18</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 19</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 20</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 21</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 22</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 23</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 24</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 25</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 26</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 27</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 28</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 29</b><span>☐ 3 min</span></div>
+    <div class="tracker-cell"><b>Day 30</b><span>☐ Goal ✨</span></div>
+  </div>
+
+  <h3>Bonus 1：写真つき 朝3ポーズ・リファレンス</h3>
+  <div class="pose-grid">
+    <div class="pose-card">
+      <img src="./03-cat-cow-pose.jpg" alt="Cat Cow">
+      <div class="pbody"><strong>① 猫と牛 (Cat-Cow)</strong>息を吸いながら胸を開き、吐きながら背中を丸める。60秒。</div>
+    </div>
+    <div class="pose-card">
+      <img src="./04-downward-dog-pose.jpg" alt="Downward Dog">
+      <div class="pbody"><strong>② 下犬 (Downward Dog)</strong>手で床を優しく押し、背中を長く伸ばす。45秒。</div>
+    </div>
+    <div class="pose-card">
+      <img src="./01-morning-yoga.jpg" alt="Breath Reset">
+      <div class="pbody"><strong>③ 呼吸リセット (Seated Breath)</strong>あぐらで座り、肩の力を抜いてゆっくり5呼吸。</div>
+    </div>
+  </div>
+
+  <h3>Bonus 2：35歳からの失敗しないヨガウエア選び 4チェック</h3>
+  <ul class="check-list">
+    <li>☐ <strong>サイズ実測：</strong> 推定で買わず、アンダーバストとウエストを測ってから選ぶ。</li>
+    <li>☐ <strong>透け＆しゃがみテスト：</strong> ハイウエスト＆厚みのあるマット生地なら前屈してもズレない。</li>
+    <li>☐ <strong>肩ひも＆縫い目：</strong> 細いストラップでも食い込まないフラットシーム設計を選ぶ。</li>
+    <li>☐ <strong>朝の気分が上がる色：</strong> エスプレッソ・セージ・オートミールなど肌なじみの良い色を1セット。</li>
+  </ul>
+</section>
+
+</body>
+</html>

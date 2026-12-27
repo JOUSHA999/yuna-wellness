@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YUNA Wellness (@yuna.moves.2026) — Morning Yoga & Activewear</title>
+<meta name="description" content="35歳からの朝ヨガ3分リセット習慣・ワークブック・正直アクティブウエアレビュー by YUNA (@yuna.moves.2026)">
+<style>
+  :root {
+    --bg: #f7f4ee;
+    --card: #ffffff;
+    --ink: #24201d;
+    --muted: #6e665e;
+    --sage: #6a7d69;
+    --rose: #b88b82;
+    --line: #e7e0d6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Hiragino Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: linear-gradient(180deg, #f8f5ef 0%, #efe9df 100%);
+    color: var(--ink);
+    min-height: 100vh;
+    padding: 36px 16px 64px;
+  }
+  .wrap { max-width: 440px; margin: 0 auto; }
+  .profile { text-align: center; margin-bottom: 26px; }
+  .avatar {
+    width: 104px; height: 104px; border-radius: 50%; object-fit: cover;
+    border: 3px solid #fff; box-shadow: 0 10px 28px rgba(36,32,29,0.14);
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-family: "Hiragino Mincho ProN", Georgia, serif;
+    font-size: 24px; font-weight: 600; letter-spacing: 0.02em;
+  }
+  .handle { font-size: 13px; color: var(--sage); font-weight: 600; margin-top: 4px; }
+  .bio { font-size: 13.5px; color: var(--muted); line-height: 1.65; margin-top: 10px; }
+  .badge {
+    display: inline-block; margin-top: 10px; font-size: 11px;
+    padding: 4px 10px; border-radius: 999px; background: rgba(106,125,105,0.12);
+    color: var(--sage); font-weight: 600;
+  }
+  .featured {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+    overflow: hidden; box-shadow: 0 12px 30px rgba(36,32,29,0.08);
+    margin-bottom: 16px;
+  }
+  .featured img { width: 100%; height: 220px; object-fit: cover; object-position: center 22%; display: block; }
+  .featured-body { padding: 18px 20px 20px; }
+  .eyebrow { font-size: 10.5px; letter-spacing: 0.16em; color: var(--sage); font-weight: 700; text-transform: uppercase; }
+  .featured h2 {
+    font-family: "Hiragino Mincho ProN", Georgia, serif;
+    font-size: 19px; line-height: 1.4; margin: 6px 0 8px;
+  }
+  .featured p { font-size: 13px; color: var(--muted); line-height: 1.6; margin-bottom: 14px; }
+  .price-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 14px; }
+  .price-now { font-size: 22px; font-weight: 700; color: var(--ink); }
+  .price-old { font-size: 13px; color: #9c938a; text-decoration: line-through; }
+  .price-tag { font-size: 11px; background: #f4ebe7; color: #9a5f53; padding: 3px 8px; border-radius: 999px; font-weight: 600; }
+  .btn-primary {
+    display: block; width: 100%; text-align: center; text-decoration: none;
+    background: var(--ink); color: #fff; padding: 14px 18px; border-radius: 12px;
+    font-size: 14px; font-weight: 600; transition: opacity .15s;
+  }
+  .btn-primary:hover { opacity: 0.9; }
+  .section-lbl {
+    font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--muted); font-weight: 700; margin: 22px 4px 10px;
+  }
+  .link-card {
+    display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink);
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 12px 14px; margin-bottom: 10px;
+    box-shadow: 0 4px 14px rgba(36,32,29,0.04); transition: transform .15s;
+  }
+  .link-card:hover { transform: translateY(-1px); }
+  .thumb { width: 54px; height: 54px; border-radius: 12px; object-fit: cover; flex-shrink: 0; }
+  .l-title { font-size: 14px; font-weight: 700; }
+  .l-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .arrow { margin-left: auto; color: var(--muted); font-size: 16px; }
+  .socials { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+  .soc {
+    text-align: center; text-decoration: none; color: var(--ink);
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 11px; font-size: 13px; font-weight: 600;
+  }
+  footer { text-align: center; font-size: 11px; color: #8c837a; margin-top: 28px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="profile">
+    <img class="avatar" src="assets/01-yuna.jpg" alt="YUNA Wellness">
+    <h1>YUNA Wellness</h1>
+    <div class="handle">@yuna.moves.2026</div>
+    <p class="bio">
+      35歳から、からだをいたわる毎朝7時の3分習慣。<br>
+      Morning Yoga · Body Confidence · Honest Activewear Reviews
+    </p>
+    <span class="badge">AI-Created Virtual Wellness Personality</span>
+  </section>
+
+  <section class="featured">
+    <img src="assets/05-golden-hour-sage.jpg" alt="30-Day Morning Reset Workbook">
+    <div class="featured-body">
+      <div class="eyebrow">DIGITAL WORKBOOK • PDF + FRIDGE TRACKER</div>
+      <h2>35歳からの朝ヨガ 30日間リセット・ワークブック</h2>
+      <p>
+        毎日3分で終わる30日間の実践ルール、冷蔵庫に貼れる達成トラッカー、写真つき朝3ポーズガイド、失敗しないウエア選びチェック表つき。
+      </p>
+      <div class="price-row">
+        <span class="price-now">$12.00</span>
+        <span class="price-old">$15.99</span>
+        <span class="price-tag">Launch Offer</span>
+      </div>
+      <a class="btn-primary" href="assets/YUNA_30Day_Morning_Reset_Workbook.pdf" target="_blank">
+        ワークブックを開く / Preview Workbook PDF →
+      </a>
+    </div>
+  </section>
+
+  <div class="section-lbl">YUNA's Activewear Picks (Honest Reviews)</div>
+
+  <a class="link-card" href="https://www.instagram.com/yuna.moves.2026/" target="_blank">
+    <img class="thumb" src="assets/06-flux-dusty-rose-outfit.jpg" alt="Dusty Rose Ribbed Yoga Set">
+    <div>
+      <div class="l-title">Dusty-Rose Ribbed Yoga Set</div>
+      <div class="l-sub">締めつけずズレない・35+おすすめリブセットアップ</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="link-card" href="https://www.instagram.com/yuna.moves.2026/" target="_blank">
+    <img class="thumb" src="assets/01-yuna.jpg" alt="Espresso Matte Sports Bra & Leggings">
+    <div>
+      <div class="l-title">Espresso Matte Sports Bra &amp; High-Rise Leggings</div>
+      <div class="l-sub">毎朝7時の定番・前屈しても透けないマット素材</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="link-card" href="assets/YUNA_30Day_Morning_Reset_Workbook.html" target="_blank">
+    <img class="thumb" src="assets/05-golden-hour-sage.jpg" alt="Interactive Digital Tracker">
+    <div>
+      <div class="l-title">Interactive 30-Day Checklist (Web Edition)</div>
+      <div class="l-sub">スマホで毎日チェックできるインタラクティブ版</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <div class="socials">
+    <a class="soc" href="https://www.instagram.com/yuna.moves.2026/" target="_blank">Instagram</a>
+    <a class="soc" href="https://www.tiktok.com/@yuna.moves.2026" target="_blank">TikTok</a>
+  </div>
+
+  <footer>
+    © 2026 YUNA Wellness (@yuna.moves.2026)<br>
+    AI-created virtual fitness &amp; activewear persona.
+  </footer>
+</main>
+</body>
+</html>
